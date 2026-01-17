@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+database.db
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
